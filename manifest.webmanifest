@@ -1,7 +1,7 @@
 {
-  "name": "Conjugaison pas à pas",
-  "short_name": "Conjugaison",
-  "description": "S'entraîner à la conjugaison, une forme à la fois, avec des aides.",
+  "name": "Cap sur les verbes !",
+  "short_name": "Cap verbes",
+  "description": "Outil gratuit pour s'entraîner à la conjugaison, une forme à la fois, avec des aides. Pôle territorial Le Près Serré.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
@@ -10,8 +10,23 @@
   "background_color": "#fbf7ef",
   "theme_color": "#1d5fa8",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
