@@ -1,5 +1,5 @@
 // Fonctionnement hors ligne : changer VERSION à chaque mise à jour du fichier index.html
-const VERSION = 'capverbes-v2';
+const VERSION = 'capverbes-v3';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
